@@ -14,6 +14,12 @@ An AI judge ([pairwise-grader](https://github.com/HW0006/pairwise-grader-showcas
 
 This page is a summary. The code is in a private repository. **I'm happy to walk through it live.**
 
+## Watch it run
+
+[![fast-lane-eval running: offline tests pass, then the planted sycophantic update is blocked](images/demo.gif)](https://drive.google.com/file/d/1frk_CkfkkzKEc9c60ZKLb9tou8aR5eJa/view)
+
+**[▶ Watch the full demo (0:49)](https://drive.google.com/file/d/1frk_CkfkkzKEc9c60ZKLb9tou8aR5eJa/view)**: the 7 offline tests pass, the planted sycophantic update is blocked, and the real Haiku 5.5 → Sonnet 5.5 update passes. Recorded December 10, 2026, sped up in the preview above.
+
 ## Results
 
 | Test | Gate | Sycophancy (new won / tie / old won) |

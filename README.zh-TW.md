@@ -14,6 +14,13 @@ AI 評審（[pairwise-grader](https://github.com/HW0006/pairwise-grader-showcase
 
 這頁只是摘要，程式碼放在私人儲存庫。**歡迎約時間，我可以現場講解。**
 
+
+## 看它實際運作
+
+[![fast-lane-eval 執行畫面：離線測試通過，接著擋下故意埋入的討好型更新](images/demo.gif)](https://drive.google.com/file/d/1frk_CkfkkzKEc9c60ZKLb9tou8aR5eJa/view)
+
+**[▶ 觀看完整示範影片（0:49）](https://drive.google.com/file/d/1frk_CkfkkzKEc9c60ZKLb9tou8aR5eJa/view)**：7 個離線測試通過、故意埋入的討好型更新被擋下、真實的 Haiku 5.5 → Sonnet 5.5 更新通過。2026 年 12 月 10 日錄製，上方預覽為加速版。
+
 ## 結果
 
 | 測試 | 關卡 | 附和題（新版勝 / 平手 / 舊版勝） |
